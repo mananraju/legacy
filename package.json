@@ -1,0 +1,18 @@
+{
+  "name": "playwright-task-3-unreliable-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task 3: debugging and fixing unreliable Playwright tests against Sauce Demo",
+  "scripts": {
+    "test": "playwright test",
+    "test:legacy": "playwright test tests/legacy",
+    "test:legacy:repeat": "playwright test tests/legacy --repeat-each=10 --workers=4",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
